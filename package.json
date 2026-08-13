@@ -1,6 +1,6 @@
 {
   "name": "istanbul-threshold-checker",
-  "version": "0.2.1",
+  "version": "0.2.1-lineaje-01",
   "description": "Utility module to check istanbul thresholds",
   "main": "index.js",
   "dependencies": {
@@ -18,10 +18,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/peterjwest/istanbul-threshold-checker.git"
+    "url": "https://github.com/lineaje-labs-gos/peterjwest-istanbul-threshold-checker"
   },
   "author": "Peter West",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "bugs": {
     "url": "https://github.com/peterjwest/istanbul-threshold-checker/issues"
   },
